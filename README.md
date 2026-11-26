@@ -1,4 +1,4 @@
-# ML Assignment 3 — CIFAR-10: MLPs, CNNs, autoencoders, SVMs and clustering
+# ML Assignment 3: CIFAR-10: MLPs, CNNs, autoencoders, SVMs and clustering
 
 Mohammed Aflah · Roll number **P26AI0009**
 
